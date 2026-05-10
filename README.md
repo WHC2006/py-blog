@@ -56,6 +56,10 @@ python blog.py
 打开 <http://127.0.0.1:8765>，登录入口在 `/admin/login`。
 若没设置 `BLOG_ADMIN_PASSWORD`，**首次启动会在终端打印一次随机密码**，请立刻收好。
 
+### 教学 Wiki（设计说明）
+
+面向初学者的设计动机、技术选型与不做什么的理由，见仓库内 **[wiki/Home.md](wiki/Home.md)**（Markdown 全文，可与 GitHub Wiki 分开同步）。
+
 ### 环境变量
 
 | 变量 | 默认 | 说明 |
@@ -156,6 +160,10 @@ python blog.py
 Open <http://127.0.0.1:8765>. Admin login lives at `/admin/login`.
 If `BLOG_ADMIN_PASSWORD` is unset, **a random password is printed once** to
 the terminal on first boot — copy it immediately.
+
+### Teaching wiki (design notes)
+
+Beginner-oriented rationale for design choices and trade-offs lives in **[wiki/Home.md](wiki/Home.md)** (Markdown in-repo; sync separately if you use GitHub Wiki).
 
 ### Environment variables
 
